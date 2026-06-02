@@ -1,0 +1,7 @@
+lt\viko\eif\imran\Task3\Task3Application.class
+lt\viko\eif\imran\Task3\model\Student.class
+lt\viko\eif\imran\Task3\config\JerseyConfig.class
+lt\viko\eif\imran\Task3\model\Subject.class
+lt\viko\eif\imran\Task3\service\StudentServiceImpl.class
+lt\viko\eif\imran\Task3\resource\StudentResource.class
+lt\viko\eif\imran\Task3\service\StudentService.class
