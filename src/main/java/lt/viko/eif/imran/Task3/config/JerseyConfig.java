@@ -15,5 +15,6 @@ public class JerseyConfig extends ResourceConfig {
     public JerseyConfig() {
         // Register the StudentResource endpoint so the server knows about it
         register(StudentResource.class);
+        register(io.swagger.v3.jaxrs2.integration.resources.OpenApiResource.class);
     }
 }
